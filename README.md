@@ -44,6 +44,15 @@ Users who need electrical parameters or demand have to build them from public so
 - OCCTO (Organization for Cross-regional Coordination of Transmission Operators): area supply and demand, interconnection capacities, flows on major lines.
 - The system information published by each transmission and distribution company.
 
+## Impedances
+
+Impedances (line constants and transformer constants) are **not** included, because the sources they come from do not allow redistribution. Users who need them should either
+
+- obtain the impedance tables (tables of line constants and system constants) published by each general transmission and distribution company themselves, under that company's terms of use, or
+- estimate them from typical per-kilometre values for each voltage class (and conductor type) and from line lengths that they measure themselves, for example on the REI grid GIS, together with typical percent impedances for transformers.
+
+Please do not add these tables, or values copied from them, to this repository or redistribute them.
+
 ## Sources and method
 
 - The network skeleton (lines and substations) is based on the power-grid GIS of the **Renewable Energy Institute (REI, 自然エネルギー財団)**.
@@ -61,4 +70,4 @@ Users who need electrical parameters or demand have to build them from public so
 
 日本の基幹系統（154 kV以上と沖縄の132 kV）の、匿名化したトポロジーです。母線どうしが何の枝（線路・変圧器・母線連絡・直流）でつながっているか、母線のエリアと電圧階級、枝の常時の開閉だけを収めています。
 
-設備名、座標、こう長、インピーダンス、容量、変圧器容量、回線数・バンク数、発電機（位置・容量・燃料）、需要は含みません。系統の骨格は自然エネルギー財団（REI）の電力系統GISに基づいています。トポロジーは各一般送配電事業者（10社）が公表している系統図も参照しており、端点・母線区分・常時の開閉状態は、これらの系統図、各社とOCCTOの公表資料、2025年度の潮流実績で確かめています。図はエリアごとの抽象配置で、地理上の位置ではありません。
+設備名、座標、こう長、インピーダンス、容量、変圧器容量、回線数・バンク数、発電機（位置・容量・燃料）、需要は含みません。インピーダンスは元の資料の再配布ができないため含みません。必要な場合は、各一般送配電事業者が公表しているインピーダンス表を各自で取得するか、電圧階級ごとの代表値と各自で測ったこう長から推定してください（表やその転記値を本リポジトリに加えたり再配布したりしないでください）。系統の骨格は自然エネルギー財団（REI）の電力系統GISに基づいています。トポロジーは各一般送配電事業者（10社）が公表している系統図も参照しており、端点・母線区分・常時の開閉状態は、これらの系統図、各社とOCCTOの公表資料、2025年度の潮流実績で確かめています。図はエリアごとの抽象配置で、地理上の位置ではありません。
