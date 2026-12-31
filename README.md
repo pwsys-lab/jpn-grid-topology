@@ -59,6 +59,10 @@ Please do not add these tables, or values copied from them, to this repository o
 - The topology also refers to the **system diagrams (系統図) published by each of the ten general transmission and distribution companies** (Hokkaido, Tohoku, TEPCO, Chubu, Hokuriku, Kansai, Chugoku, Shikoku, Kyushu and Okinawa). Terminal identification, bus sections and normal switching states were checked against these diagrams, the capacity tables published by the same companies and OCCTO, and measured line flows for fiscal year 2025.
 - The topology corresponds to fiscal year 2025 (April 2025 to March 2026).
 
+## Disclaimer
+
+This dataset was compiled from public sources and may contain errors, such as missing or incorrect connections, bus sections or switching states. It is provided "as is", without warranty of any kind. The authors accept no liability for any loss or damage arising from the use of this dataset, including damage caused by inconsistencies in the topology.
+
 ## License
 
 - Data (`data/`, `figures/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please cite this repository, REI as the source of the underlying grid GIS, and the general transmission and distribution companies as the source of the system diagrams the topology refers to.
@@ -71,3 +75,5 @@ Please do not add these tables, or values copied from them, to this repository o
 日本の基幹系統（154 kV以上と沖縄の132 kV）の、匿名化したトポロジーです。母線どうしが何の枝（線路・変圧器・母線連絡・直流）でつながっているか、母線のエリアと電圧階級、枝の常時の開閉だけを収めています。
 
 設備名、座標、こう長、インピーダンス、容量、変圧器容量、回線数・バンク数、発電機（位置・容量・燃料）、需要は含みません。インピーダンスは元の資料の再配布ができないため含みません。必要な場合は、各一般送配電事業者が公表しているインピーダンス表を各自で取得するか、電圧階級ごとの代表値と各自で測ったこう長から推定してください（表やその転記値を本リポジトリに加えたり再配布したりしないでください）。系統の骨格は自然エネルギー財団（REI）の電力系統GISに基づいています。トポロジーは各一般送配電事業者（10社）が公表している系統図も参照しており、端点・母線区分・常時の開閉状態は、これらの系統図、各社とOCCTOの公表資料、2025年度の潮流実績で確かめています。図はエリアごとの抽象配置で、地理上の位置ではありません。
+
+**免責**：本データセットは公開資料をもとに作成したもので、接続・母線区分・開閉状態の欠落や誤りなど、誤りを含む可能性があります。現状のまま提供し、いかなる保証もしません。本データセットの利用によって生じた損害（トポロジーの不整合によって生じた損害を含む）について、著者は責任を負いません。
