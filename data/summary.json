@@ -1,0 +1,31 @@
+{
+ "buses": 1413,
+ "branches": 1710,
+ "buses_by_area": {
+  "chubu": 264,
+  "chugoku": 48,
+  "hokkaido": 76,
+  "hokuriku": 64,
+  "kansai": 214,
+  "kyushu": 104,
+  "okinawa": 12,
+  "shikoku": 39,
+  "tohoku": 245,
+  "tokyo": 347
+ },
+ "buses_by_voltage_kv": {
+  "132": 12,
+  "154": 672,
+  "187": 97,
+  "220": 126,
+  "275": 365,
+  "500": 141
+ },
+ "branches_by_kind": {
+  "bus_coupler": 20,
+  "dc_link": 7,
+  "line": 1512,
+  "transformer": 171
+ },
+ "normally_open_branches": 46
+}
